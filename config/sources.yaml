@@ -1,0 +1,5 @@
+sources:
+  - id: ejemplo_boletin
+    nombre: Fuente de ejemplo
+    url: https://www.gob.mx/imta/es/archivo/prensa?utm_medium=rss&utm_source=rss
+    enabled: true
